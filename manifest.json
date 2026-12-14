@@ -1,6 +1,6 @@
 {
-  "name": "观象阁 · 中华传统术数可视化全览",
-  "short_name": "观象阁",
+  "name": "大宝观象阁 · 中华传统术数小馆",
+  "short_name": "大宝观象阁",
   "description": "八字四柱、紫微斗数、七政四余、六爻3D铜钱、月老灵签、面相实测、3D电子风水罗盘与DeepSeek观象大师",
   "start_url": "./",
   "display": "standalone",
